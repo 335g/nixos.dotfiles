@@ -5,7 +5,9 @@
     ./configs/home-manager/direnv.nix
     ./configs/home-manager/eza
     ./configs/home-manager/fzf.nix
+    ./configs/home-manager/gh.nix
     ./configs/home-manager/git.nix
+    ./configs/home-manager/ghostty.nix
     ./configs/home-manager/helix
     ./configs/home-manager/lazygit.nix
     ./configs/home-manager/starship.nix
@@ -21,7 +23,6 @@
     dust # du alternative
     fd # find alternative
     ghq # git repository manager
-    ghostty
     jq # json parser
     jnv # json parser
     lazydocker
