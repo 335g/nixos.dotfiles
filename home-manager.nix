@@ -18,6 +18,7 @@
   home.packages = with pkgs; [
     atac # simple API client
     bat # cat alternative
+    comma
     docker-client
     docker-compose
     dust # du alternative
