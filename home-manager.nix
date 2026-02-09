@@ -37,6 +37,8 @@
     zip
   ];
 
+  # 日本語入力
+  # cf. https://zenn.dev/mityu/articles/nixos-fcitx5-mozc
   i18n.inputMethod = {
     enable = true;
     type = "fcitx5";
