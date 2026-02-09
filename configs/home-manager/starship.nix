@@ -1,5 +1,3 @@
-{ configs, pkgs, ... }:
-
 {
   programs.starship = {
     enable = true;
