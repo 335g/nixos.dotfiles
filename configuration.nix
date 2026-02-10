@@ -76,6 +76,9 @@
     #media-session.enable = true;
   };
 
+  # AppArmor
+  security.apparmor.enable = true;
+
   # Enable touchpad support (enabled default in most desktopManager).
   # services.xserver.libinput.enable = true;
 
@@ -163,11 +166,20 @@
     permitRootLogin = "no";
   };
 
+  # journalログの保持期間
+  services.journald.extraConfig = ''
+    SystemMaxUse=500M;
+    MaxRetentionSec=1month;
+  '';
+  
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];
   # networking.firewall.allowedUDPPorts = [ ... ];
   # Or disable the firewall altogether.
-  networking.firewall.enable = true;
+  networking.firewall = {
+    enable = true;
+    allowedTCPPorts = [ 22 ];
+  };
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
@@ -176,6 +188,13 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.11"; # Did you read the comment?
+
+  # 自動アップグレード
+  system.autoUpgrade = {
+    enable = true;
+    allowReboot = true;
+    dates = "daily";
+  };
   
   nix = {
     settings = {
