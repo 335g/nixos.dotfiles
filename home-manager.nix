@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./configs/home-manager/claude.nix
     ./configs/home-manager/direnv.nix
     ./configs/home-manager/eza
     ./configs/home-manager/fzf.nix
