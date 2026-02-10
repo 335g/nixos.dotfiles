@@ -9,11 +9,9 @@
       # theme = "Catppuccin Mocha";
       theme = "Iceberg Dark";
       font-family = "\"UDEV Gothic NF\"";
-      font-size = 12;
-      font-thicken = true;
-      font-feature = "-dlig";
-
-      
+      font-size = 13;
+      window-padding-x = 8;
+      window-padding-y = 3;
     };
   };
 }
