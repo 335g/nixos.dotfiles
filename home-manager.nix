@@ -33,6 +33,8 @@
     oxker
     procs # ps alternative
     ripgrep # grep alternative
+    spotify # Music
+    tailspin # log file highlighter
     unzip
     vscode
     zellij # terminal multiplexer

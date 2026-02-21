@@ -8,6 +8,7 @@
     shellAliases = {
       e = "eza --icons always";
       lgit = "lazygit";
+      ldocker = "lazydocker";
     };
     sessionVariables = {
       EDITOR = "helix";
